@@ -1,2 +1,54 @@
 body{
+	margin:0;
+	min-height:100vh;
+	background:#000;
+	color:#eee;
+	font-family:sans-serif;
+	text-align:center;
+}
+
+#main{
+	width:90%;
+	margin:2em auto;
+	padding:1.5em;
+	background:#151515;
+	border-radius:1.5em
+}
+
+.row label {
+	width: 6em;
+	text-align: left;
+    }
+
+.row input {
+	flex: 1;
+      }
+
+.row span {
+	width: 4.5em;
+	text-align: right;
+	  }
+
+#songs{
+	margin:1em 0;
+	color:#aaa;
+}
+#songs::file-selector-button{
+	padding:0.7em 1.4em;
+	margin-right:1em;
+	font-size:1em;
+	font-family:inherit;
+	color:#fff;
+	background:#1e73e8;
+	border:none;
+	border-radius:0.8em;
+	cursor:pointer;
+	transition:background 0.2s;
+}
+
+#songs::file-selector-button:hover{
+	background:#4a93f0
+}
+.row{
+	display:flex;
 }
