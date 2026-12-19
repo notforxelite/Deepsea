@@ -9,6 +9,41 @@
 	<body>
 		<div id="main">
 			<h1>Deepsea</h1>
+			<hr>
+			<input id="songs" type="file"accept="audio/*">
+			<audio id="player"controls></audio>
+			<div class="row">
+				<label for="effect">Effect"</label>
+				<input id="effect" type="range" min="200" max="8000" value="800">
+				<span id="effectVal">800 Hz</span>
+			</div>
+			<div class="row">
+				<label for="bass">Bass</label>
+				<input id="bass" type="range" min="0" max="20" value="10">
+				<span id="bassVal">10 dB</span>
+			</div>
+			<div class="row">
+				<label for="wobble">Wobble</label>
+				<input id="wobble" type="range" min="0" max="600" value="150">
+				<span id="wobbleVal">150</span>
+			</div>
+			<div class="row">
+				<label for="reverb">Reverb</label>
+				<input id="reverb" type="range" min="0" max="100" value="30">
+				<span id="reverbVal">30%</span>
+			</div>
+			<div class="row">
+				<label for="speed">Speed</label>
+				<input id="speed" type="range" min="0.5" max="1.2" step="0.01" value="0.9">
+				<span id="speedVal">0.9x</span>
+			</div>
+			<div class="row">
+				<label for="vol">Volume</label>
+				<input id="vol" type="range" min="0" max="1" step="0.01" value="0.4">
+				<span id="volVal">40%</span>
+			</div>
+
 		</div>
 		<script src="script.js"></script>
 	</body>
+</html>
