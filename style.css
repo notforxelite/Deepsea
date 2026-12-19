@@ -52,3 +52,25 @@ body{
 .row{
 	display:flex;
 }
+
+#export{
+	padding:0.8em 2em;
+	margin-top:0.5em;
+	font-size:1.1em;
+	font-family:inherit;
+	color:#fff;
+	background:#1a78e8;
+	border:none;
+	border-radius:0.8em;
+	cursor:pointer;
+	transition:background 0.2s;
+}
+
+#export:hover{
+	background:#4a93a0;
+}
+
+h1{
+	text-transform:uppercase;
+	letter-spacing:0.4em;
+}
