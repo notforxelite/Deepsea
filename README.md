@@ -33,7 +33,7 @@ Think of it like this, your song goes through a chain of effects , which are the
 
 # AI Usage
 
-I got some help from ai in my js, It's under 17% of my whole code.
+i wrote js from ai. but the whole css and html is myself.
 
 # Struggles
 
