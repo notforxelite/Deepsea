@@ -45,7 +45,7 @@ Live demo: https://notforxelite.github.io/Deepsea/
 Note: use any small audio for testing, as it can take a while to render on low end devices.
 
 # Images
-`![Deepsea screenshot](screenshotK.png)
+`![Deepsea screenshot](ScreenshotK.png)
 
 # Thank you
 
